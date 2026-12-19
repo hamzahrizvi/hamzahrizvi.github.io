@@ -896,7 +896,7 @@ section{padding-top:64px!important;padding-bottom:64px!important}
 
 <section id="skills">
   <div class="wrap">
-    <div class="sh"><p class="eb"><b>04</b><i></i>Elements</p><h2><span>The periodic table of <em class="s">my stack.</em></span></h2><p class="note">24 elements in four families. Hover a tile to see where it's proved, or pick a family to light it up.</p></div>
+    <div class="sh"><p class="eb"><b>04</b><i></i>Elements</p><h2><span>The periodic table of <em class="s">my stack.</em></span></h2><p class="note">16 elements in four families. Hover a tile to see where it's proved, or pick a family to light it up.</p></div>
     <div class="chips-f" id="fam" role="group" aria-label="Filter by family">
       <button type="button" data-f="" aria-pressed="true">All</button>
       <button type="button" data-f="ai" aria-pressed="false" style="--c:var(--f-ai)"><i></i>AI &amp; evaluation</button>
@@ -1023,30 +1023,22 @@ section{padding-top:64px!important;padding-bottom:64px!important}
   // periodic table; every proof line restates something already on this page
   var FAM={ai:'AI & evaluation',sw:'Software',ind:'Industrial',del:'Delivery'};
   var EL=[
-    ['Rg','RAG','ai','Hybrid BM25 + dense retrieval merged by rank fusion, in GroundedOps. 300+ accounts a week.','#groundedops','file-search'],
-    ['Rr','Reranking','ai','A sigmoid-calibrated cross-encoder reranks every result set in GroundedOps.','#groundedops','list-ordered'],
-    ['Nl','Grounding','ai','An NLI entailment check verifies every sentence against its source before it is shown.','#groundedops','shield-check'],
-    ['Ev','Evals','ai','A 34-case eval harness and 140+ regression tests gate every change.','#groundedops','clipboard-check'],
+    ['Rg','RAG','ai','Hybrid retrieval over product manuals in GroundedOps. Every answer cites its page, and a sentence-level check refuses anything the source does not support.','#groundedops','file-search'],
+    ['Ev','Evals','ai','140+ regression tests, each named after a real bug, and a 34-case eval harness gate every change.','#groundedops','clipboard-check'],
     ['Ag','Agents','ai','An agent QA office: scheduled departments, held-out questions, a merge gate and human approval.','#reel','bot'],
-    ['Cn','CNN','ai','Hierarchical EfficientNetB0 on 274k faces. 92.6% near-group accuracy.','#age','scan-face'],
-    ['Tf','TF / Keras','ai','Six tracked experiments, two failures kept, GPU-accelerated training.','#age','tensorflow'],
-    ['Pr','Prompting','ai','LLM query rewriting with per-session memory (Rewrite-Retrieve-Read) in GroundedOps.','#groundedops','message-square-text'],
+    ['Cv','Vision','ai','Hierarchical EfficientNetB0 in TensorFlow on 274k faces. 92.6% within one age group.','#age','tensorflow'],
+    ['Bi','Biometrics','ai','Age estimation, face payment and access control wired into machines, kiosks and warehouses.','#work','scan-face'],
     ['Py','Python','sw','The backend behind GroundedOps and the age-estimation pipeline.','#groundedops','python'],
     ['Fa','FastAPI','sw','The service behind the GroundedOps widget and admin console.','#groundedops','fastapi'],
     ['Re','React','sw','The embeddable widget and admin console front end.','#groundedops','react'],
     ['Dk','Docker','sw','GroundedOps is containerised for reproducible deployment.','#groundedops','docker'],
-    ['Ch','ChromaDB','sw','The vector store inside GroundedOps.','#groundedops','database'],
-    ['Rs','REST APIs','sw','Designing and debugging integrations across 15 concurrent deployments.','#deployments','arrow-left-right'],
-    ['Wh','Webhooks','sw','Webhook and authentication flows connecting devices to customer platforms.','#deployments','webhook'],
-    ['Pl','PLC','ind','Certified in PLC, VFD and HMI programming; automation engineer at Tripack Films, Pakistan.','#track','cpu'],
-    ['Vf','Drives','ind','Motors and drives on a live production site at Tripack Films.','#track','gauge'],
-    ['Hm','HMI','ind','HMI design and troubleshooting, part of the same certification.','#track','monitor'],
-    ['Bm','BMS','ind','Building-management system work for utility monitoring and automation.','#track','building-2'],
-    ['Om','Omron','ind','Certified in Omron robot control and command.','#track','cog'],
-    ['Dp','Rollouts','del','15 concurrent deployments across 10+ countries.','#deployments','rocket'],
+    ['Ap','APIs','sw','REST, webhook and authentication flows connecting devices to customer platforms, across 15 concurrent deployments.','#deployments','arrow-left-right'],
+    ['Az','Azure','sw','Azure OpenAI, App Service and virtual machines.','#about','container'],
+    ['Pl','PLC','ind','Certified in PLC, VFD and HMI programming; automation engineer on a live production site at Tripack Films.','#track','cpu'],
+    ['Ro','Robotics','ind','MSc in Robotics and Automation, and certified in Omron robot control and command.','#track','cog'],
+    ['Dp','Rollouts','del','15 concurrent deployments across 10+ countries, and the escalation point when one breaks.','#deployments','rocket'],
     ['Dc','Docs','del','30+ integration guides, specs and mapping documents.','#deployments','file-text'],
-    ['Tr','Training','del','10+ training sessions to groups of 30+.','#deployments','presentation'],
-    ['Es','Escalation','del','The escalation point for deployment-critical failures.','#deployments','siren']
+    ['Tr','Training','del','10+ training sessions to groups of 30+.','#deployments','presentation']
   ];
   function ic(name){ return 'url(img/icons/'+name+'.svg)'; }
   var pt=document.getElementById('pt'), panel=document.getElementById('ptPanel');
