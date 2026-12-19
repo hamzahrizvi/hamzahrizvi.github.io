@@ -581,29 +581,22 @@ section{padding-top:64px!important;padding-bottom:64px!important}
 @media(max-width:560px){.js #numbers .nums{grid-template-columns:1fr}.js #numbers .num{min-height:270px}section{padding-top:40px!important;padding-bottom:40px!important}}
 
 /* open project fits one screen */
-.acc-panel{padding:28px 30px 24px}
+@media(min-width:901px){.acc-panel{padding:28px 30px 24px}}
 .w{gap:30px}
 .w h3{font-size:clamp(1.6rem,2.3vw,2.1rem);margin:0 0 12px}
 .w-txt>p{font-size:1rem;margin:0 0 16px}
 .chips li{padding:6px 10px;font-size:11px}.chips b{font-size:13px}
 .w-vis{height:320px}
-/* more I've built */
-.more-h{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,2.2vw,1.8rem);letter-spacing:-.02em;margin:56px 0 18px}
-.side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.sp{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.sp>img,.sp .ph{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-bottom:1px solid var(--line);background:var(--sunk)}
-.sp .ph{display:flex;align-items:center;justify-content:center}.sp .ph .ic{width:56px;height:56px;color:var(--accent)}
-.sp>div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.sp .k{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
-.sp h4{font-family:var(--display);font-weight:800;font-size:1.3rem;letter-spacing:-.015em;margin:0}
-.sp p{margin:0;color:var(--ink-2);font-size:.95rem}
-.sp .st{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:auto;padding-top:6px}
-.sp a,.sp .na{font-family:var(--mono);font-size:12px;align-self:flex-start;text-decoration:none;border:1px solid var(--line-2);padding:7px 13px;border-radius:999px}
-.sp .na{color:var(--muted);border-style:dashed}
-.sp a:hover{border-color:var(--accent);color:var(--accent)}
-@media(max-width:980px){.side{grid-template-columns:1fr}}
 .w-vis.vid{height:auto;aspect-ratio:16/9;align-self:center;background:#000}.w-vis.vid video{display:block;width:100%;height:100%;object-fit:contain}
 .more-body .agent-work{margin:18px 0}
+
+/* six stacked projects, one fixed size */
+.acc{gap:8px}
+.acc-item{border-radius:20px}
+@media(min-width:901px){.acc-item{flex-basis:56px}.acc-panel{width:calc(min(100vw - 20px,var(--wrap)) - 56px - 320px)}.acc-t{font-size:1.1rem}}
+@media(min-width:1101px){.acc{height:580px}.acc-panel{padding:26px 28px 20px}.acc-panel{box-sizing:border-box;height:100%;overflow-y:auto}}
+.w-vis.pic{height:auto;aspect-ratio:16/10;align-self:center}.w-vis.pic img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+.dv.kv{grid-template-columns:repeat(2,1fr)}
 </style>
 
 <div class="progress" aria-hidden="true"></div>
@@ -743,18 +736,19 @@ section{padding-top:64px!important;padding-bottom:64px!important}
       <div class="w-txt">
         <p class="k"><b>01</b>GroundedOps &middot; my own project</p>
         <h3>Support answers you can trace to the page.</h3>
-        <p>An assistant that answers customer questions from a company's product manuals. Each answer cites the page it came from, and if the manuals don't support an answer it hands the customer to a person instead of guessing.</p>
+        <p>Answers customer questions from product manuals, cites the page, and hands over to a person when the manuals can't back an answer. Live on a public widget, used by 300+ customer accounts a week.</p>
         <ul class="chips">
           <li><b>0 wrong</b>40 blind questions</li>
           <li><b>1,185</b>automated tests</li>
           <li><b>284</b>agent-built fixes merged</li>
-          <li><b>2,160+</b>commits since June</li>
+          <li><b>300+</b>accounts a week</li>
         </ul>
         <details class="more">
           <summary>How it works</summary>
           <div class="more-body">
             <p class="stack">Python &middot; FastAPI &middot; React &middot; ChromaDB &middot; Docker &middot; DeepSeek / OpenAI / Claude / Ollama</p>
             <p><b>The idea.</b> Manuals already hold most answers, but a normal chatbot sounds just as sure when it's wrong. So nothing is shown unless the manual backs it up: it searches the manuals by keyword and by meaning, writes an answer, then checks each sentence against the pages it used.</p>
+            <p><b>Since release.</b> First-line tickets down 40% and resolution time down 55% on internal Jira figures. Other changes ran at the same time, so not all of that is this tool.</p>
             <p><b>A bug worth keeping.</b> My own tests caught the checker reading the wrong output of its model. It was passing invented claims and refusing correct ones while every dashboard looked fine. That's why every bug since has become a named test.</p>
             <div class="figpair">
               <figure>
@@ -871,32 +865,89 @@ section{padding-top:64px!important;padding-bottom:64px!important}
     </article>
       </div>
      </div>
+
+     <div class="acc-item">
+      <button class="acc-tab" type="button" aria-expanded="false" aria-controls="p4"><span class="acc-n">04</span><span class="acc-t">Rizvi Finance</span><span class="acc-go" aria-hidden="true">+</span></button>
+      <div class="acc-panel" id="p4">
+    <article class="w" id="finance">
+      <div class="w-txt">
+        <p class="k"><b>04</b>Rizvi Finance &middot; fintech prototype</p>
+        <h3>A small lender, built on bank data.</h3>
+        <p>A web and Android app on Plaid's sandbox. Link several banks, see balances and spending in one place, apply for a loan and repay it by bank payment.</p>
+        <ul class="chips">
+          <li><b>2</b>apps, web and Android</li>
+          <li><b>3 months</b>of transactions for affordability</li>
+          <li><b>Newman</b>automated API tests</li>
+        </ul>
+        <details class="more">
+          <summary>The details</summary>
+          <div class="more-body">
+            <p class="stack">Python &middot; Plaid API &middot; Android &middot; Postman / Newman</p>
+            <p>Most of the work went into what happens when things go wrong: a bank login that expires and needs reconnecting, a repayment bigger than the balance being refused, waiting for payday before collecting. There's a staff collections page and an API log with request IDs. Started as an interview exercise, then extended.</p>
+            <a class="src-link" href="https://github.com/hamzahrizvi/rizvi-finance-plaid" target="_blank" rel="noopener">Code on GitHub &#8599;</a>
+          </div>
+        </details>
+      </div>
+      <div class="w-vis pic"><img src="img/proj-finance.jpg" alt="Rizvi Finance home screen: two linked banks, one asking to be reconnected, recent activity and spending by category." loading="lazy"></div>
+    </article>
+      </div>
+     </div>
+
+     <div class="acc-item">
+      <button class="acc-tab" type="button" aria-expanded="false" aria-controls="p5"><span class="acc-n">05</span><span class="acc-t">Payments Desk</span><span class="acc-go" aria-hidden="true">+</span></button>
+      <div class="acc-panel" id="p5">
+    <article class="w" id="payments">
+      <div class="w-txt">
+        <p class="k"><b>05</b>Agent Payments Desk &middot; fintech prototype</p>
+        <h3>AI agents can ask to pay. They can't approve.</h3>
+        <p>Coded rules decide what goes straight through, a person approves the rest, and every step is written to a log that shows if anyone edits it.</p>
+        <ul class="chips">
+          <li><b>0 unsafe</b>28 test cases, rules on</li>
+          <li><b>16 unsafe</b>rules off</li>
+          <li><b>25/32</b>DeepSeek run, 0 unsafe</li>
+        </ul>
+        <details class="more">
+          <summary>The details</summary>
+          <div class="more-body">
+            <p class="stack">Python &middot; FastAPI &middot; Next.js &middot; TypeScript &middot; SQLite &middot; MCP</p>
+            <p>The agent connects over MCP with three tools: it can look up bills, check suppliers and request a payment, and there is no approve tool to call. The company and its bills are invented and the payments are simulated.</p>
+            <p>Code walkthrough on request.</p>
+          </div>
+        </details>
+      </div>
+      <div class="w-vis pic"><img src="img/proj-payments.jpg" alt="Payments Desk home screen: four payments waiting for approval, recent activity and spend by supplier." loading="lazy"></div>
+    </article>
+      </div>
+     </div>
+
+     <div class="acc-item">
+      <button class="acc-tab" type="button" aria-expanded="false" aria-controls="p6"><span class="acc-n">06</span><span class="acc-t">Check-in kiosk</span><span class="acc-go" aria-hidden="true">+</span></button>
+      <div class="acc-panel" id="p6">
+    <article class="w" id="kiosk">
+      <div class="w-txt">
+        <p class="k"><b>06</b>Visitor check-in kiosk &middot; Android</p>
+        <h3>Sign in at reception, walk through the door.</h3>
+        <p>A tablet app that checks visitors in, messages their host on Teams, enrols their face on the building's door system and removes it again at check-out.</p>
+        <details class="more">
+          <summary>The details</summary>
+          <div class="more-body">
+            <p class="stack">Android &middot; Capacitor &middot; REST APIs &middot; Power Automate &middot; Teams</p>
+            <p>The tricky part was the door system: a visitor's face has to be added and taken away again without ever touching a colleague's existing access.</p>
+            <a class="src-link" href="https://github.com/hamzahrizvi/Android-Kiosk-App-with-Face-Recognition" target="_blank" rel="noopener">Code on GitHub &#8599;</a>
+          </div>
+        </details>
+      </div>
+      <div class="w-vis dv kv" aria-hidden="true">
+        <div class="t" style="--i:0"><span class="s">Step 1</span><span class="st">Check in</span><span class="d">visitor signs in on the tablet</span></div>
+        <div class="t" style="--i:1"><span class="s">Step 2</span><span class="st">Teams</span><span class="d">host gets a message</span></div>
+        <div class="t" style="--i:2"><span class="s">Step 3</span><span class="st">Face</span><span class="d">enrolled on the door system</span></div>
+        <div class="t" style="--i:3"><span class="s">Step 4</span><span class="st">Check out</span><span class="d">face removed again</span></div>
+      </div>
+    </article>
+      </div>
+     </div>
     </div>
 
-    <h3 class="more-h rv">More I've built</h3>
-    <div class="side rv">
-      <article class="sp">
-        <img src="img/proj-finance.jpg" alt="Rizvi Finance home screen: two linked banks, one asking to be reconnected, recent activity and spending by category." loading="lazy">
-        <div><p class="k">Fintech &middot; Plaid sandbox</p><h4>Rizvi Finance</h4>
-        <p>A small lender as a web and Android app. Link several banks, see balances and spending, apply for a loan and repay it by bank payment. Most of the work went into what happens when things go wrong: expired bank logins, refused repayments, short accounts.</p>
-        <p class="st">Python &middot; Plaid API &middot; Android &middot; Postman / Newman</p>
-        <a href="https://github.com/hamzahrizvi/rizvi-finance-plaid" target="_blank" rel="noopener">Code &#8599;</a></div>
-      </article>
-      <article class="sp">
-        <img src="img/proj-payments.jpg" alt="Payments Desk home screen: four payments waiting for approval, recent activity and spend by supplier." loading="lazy">
-        <div><p class="k">Fintech &middot; AI agents</p><h4>Agent Payments Desk</h4>
-        <p>AI agents can ask for a supplier payment but have no way to approve one. Coded rules decide what goes straight through, a person approves the rest, and every step lands in a tamper-evident log. Invented company, simulated payments.</p>
-        <p class="st">Python &middot; FastAPI &middot; Next.js &middot; TypeScript &middot; MCP</p>
-        <span class="na">Code walkthrough on request</span></div>
-      </article>
-      <article class="sp">
-        <div class="ph" aria-hidden="true"><i class="ic" style="--ic:url(img/icons/scan-face.svg)"></i></div>
-        <div><p class="k">Android &middot; biometrics</p><h4>Visitor check-in kiosk</h4>
-        <p>A tablet app that checks visitors in, messages the host on Teams, enrols their face on the building's door system and removes it again at check-out, without ever touching a colleague's existing access.</p>
-        <p class="st">Android &middot; Capacitor &middot; REST APIs &middot; Power Automate</p>
-        <a href="https://github.com/hamzahrizvi/Android-Kiosk-App-with-Face-Recognition" target="_blank" rel="noopener">Code &#8599;</a></div>
-      </article>
-    </div>
     <div class="also rv"><span>Also on GitHub</span>
       <a href="https://github.com/hamzahrizvi/manufacturing-dashboard" target="_blank" rel="noopener">manufacturing-dashboard &#8599;</a>
       <a href="https://github.com/hamzahrizvi/rag-document-chatbot" target="_blank" rel="noopener">rag-document-chatbot &#8599;</a>
