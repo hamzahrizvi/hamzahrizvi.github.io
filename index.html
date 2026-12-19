@@ -565,6 +565,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
 }
+
+/* Compact results and in-context project films. */
+section{padding-top:64px!important;padding-bottom:64px!important}
+.js #numbers .hs{height:auto}.js #numbers .pin{position:static;height:auto;padding-top:0;overflow:visible}
+.js #numbers .rail{max-width:var(--wrap);margin:0 auto;padding:0 28px;transform:none!important;width:100%}
+.js #numbers .nums{display:grid;width:auto;grid-template-columns:repeat(4,minmax(0,1fr))}
+.js #numbers .num{min-height:320px;padding:22px;min-width:0}
+.js #numbers .hs-hint{display:none}.brand{gap:12px}.brand img{width:74px;height:58px;object-fit:contain;background:#fff;border-radius:10px;padding:8px}.brand span{font-family:var(--display);font-size:14px;max-width:110px}
+.num .ct{top:10px;right:14px}.num .lbl{font-size:.93rem}.num .src{font-size:10.5px}
+.project-video{margin:24px 0 0}.project-video video{display:block;width:100%;max-height:460px;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:16px}
+.project-video figcaption{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
+.agent-work{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}.agent-work h3{font-family:var(--display);font-size:1.65rem;margin:12px 0}.agent-work>p{max-width:76ch}
+@media(max-width:1100px){.js #numbers .nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.js #numbers .nums{grid-template-columns:1fr}.js #numbers .num{min-height:270px}section{padding-top:40px!important;padding-bottom:40px!important}}
 </style>
 
 <div class="progress" aria-hidden="true"></div>
@@ -577,7 +591,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <a href="#numbers">Numbers</a>
       <a href="#skills">Elements</a>
       <a href="#work">Work</a>
-      <a href="#reel">Films</a>
+      <a href="#agentic-work">Films</a>
       <a href="#learning">Learning</a>
       <a href="#track">Track</a>
       <a href="#cv">CV</a>
@@ -591,7 +605,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="wrap hero-in" id="heroIn">
     <p class="eyebrow">Syed Muhammad Hamzah Rizvi &middot; Manchester, UK</p>
     <h1 id="headline">Built to be right, not just <em class="s">impressive</em><span class="dot-a">.</span></h1>
-    <p class="lede">Applied AI, deployment &amp; integration. Three years taking AI and biometric systems into live production across 10+ countries.</p>
+    <p class="lede">AI products, Azure &amp; customer delivery. Three years taking AI and biometric systems into live production across 10+ countries.</p>
     <p class="proof"><span class="dot" aria-hidden="true"></span>Every number on this page names its source.</p>
     <div class="cta">
       <a class="btn primary" href="#work">Explore the work &rarr;</a>
@@ -610,7 +624,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="cta rv" style="--d:.2s">
         <a class="btn primary" href="#cv">CV &darr;</a>
         <a class="btn" href="https://github.com/hamzahrizvi" target="_blank" rel="noopener">GitHub &#8599;</a>
-        <a class="btn" href="https://linkedin.com/in/hamzah-rizvi" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+        <a class="btn" href="https://linkedin.com/in/hamzah-rizvi-90b629168" target="_blank" rel="noopener">LinkedIn &#8599;</a>
       </div>
     </div>
 
@@ -650,8 +664,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="fact"><span>Now</span><b>Technical Software Consultant, Innovative Technology</b></div>
       <div class="fact"><span>Studied</span><b>MSc Robotics &amp; Automation, Salford &mdash; Distinction</b></div>
       <div class="fact"><span>Before</span><b>Automation Engineer, Tripack Films, Pakistan</b></div>
-      <div class="fact"><span>Focus</span><b>Applied AI, deployment &amp; integration</b></div>
-      <p class="quote">&ldquo;If I can't source it, it doesn't go on the page.&rdquo;</p>
+      <div class="fact"><span>Focus</span><b>AI products, Azure &amp; customer delivery</b></div>
+      <p class="quote">&ldquo;I build AI tools people can use, and stay involved until they work in practice.&rdquo;</p>
     </div>
   </div>
 </section>
@@ -659,37 +673,36 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="numbers" class="alt">
  <div class="hs" id="hs"><div class="pin" id="hsPin">
   <div class="wrap">
-    <div class="sh"><p class="eb"><b>02</b><i></i>Numbers</p><h2><span>Proud <em class="s">moments.</em></span></h2><p class="note">Four figures, each tagged with where it came from.</p></div>
+    <div class="sh"><p class="eb"><b>02</b><i></i>Numbers</p><h2><span>Proud <em class="s">moments.</em></span></h2><p class="note">Production use, customer delivery and research results. The work behind each figure is below.</p></div>
   </div>
   <div class="rail" id="hsRail">
-    <div class="nums">
-      <div class="num rv">
+    <div class="nums">      <div class="num rv">
         <span class="ct">01 / 04</span>
-        <div class="viz"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" data-p="1"/></svg></div>
+        <div class="viz brand"><img src="img/groundedops-logo.svg" alt="GroundedOps"/><span>GroundedOps</span></div>
         <b class="big" data-count="300" data-suffix="+">300+</b>
         <span class="lbl">customer accounts a week, served by an assistant I built</span>
         <span class="src"><i class="tag v">Verified</i>live traffic, admin console</span>
       </div>
       <div class="num rv" style="--d:.1s">
         <span class="ct">02 / 04</span>
-        <div class="viz"><div class="dots" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i></div></div>
+        <div class="viz brand"><img src="img/itl-logo.png" alt="Innovative Technology"/><span>Innovative Technology</span></div>
         <b class="big" data-count="15">15</b>
-        <span class="lbl">concurrent enterprise deployments, 10+ countries</span>
+        <span class="lbl">customer deployments managed at once across 10+ countries</span>
         <span class="src"><i class="tag v">Verified</i>Innovative Technology, 2023&ndash;now</span>
       </div>
       <div class="num rv" style="--d:.2s">
         <span class="ct">03 / 04</span>
         <div class="viz"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" data-p=".926"/></svg></div>
         <b class="big" data-count="92.6" data-dec="1" data-suffix="%">92.6%</b>
-        <span class="lbl">near-group age accuracy on 274k faces</span>
+        <span class="lbl">facial age estimation: predicted within one age band of the true group</span>
         <span class="src"><i class="tag v">Verified</i><a href="https://github.com/hamzahrizvi/age-estimation-CNN" target="_blank" rel="noopener">repo &#8599;</a></span>
       </div>
       <div class="num rv" style="--d:.3s">
         <span class="ct">04 / 04</span>
-        <div class="viz fall" aria-hidden="true"><i style="--h:60%"></i><i style="--h:45%"></i></div>
+        <div class="viz brand"><img src="img/groundedops-logo.svg" alt="GroundedOps"/><span>GroundedOps</span></div>
         <b class="big sm">40% / 55%</b>
-        <span class="lbl">fall in first-line tickets / resolution time</span>
-        <span class="src"><i class="tag c">Confounded</i>ran alongside other initiatives</span>
+        <span class="lbl">fewer first-line tickets / shorter resolution times after GroundedOps launched</span>
+        <span class="src"><i class="tag c">Confounded</i>Internal Jira data; other initiatives contributed, so this is not an isolated product effect.</span>
       </div>
     </div>
   </div>
@@ -697,32 +710,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
  </div></div>
 </section>
 
-<section id="skills">
-  <div class="wrap">
-    <div class="sh"><p class="eb"><b>03</b><i></i>Elements</p><h2><span>The periodic table of <em class="s">my stack.</em></span></h2><p class="note">24 elements in four families. Hover a tile to see where it's proved, or pick a family to light it up.</p></div>
-    <div class="chips-f" id="fam" role="group" aria-label="Filter by family">
-      <button type="button" data-f="" aria-pressed="true">All</button>
-      <button type="button" data-f="ai" aria-pressed="false" style="--c:var(--f-ai)"><i></i>AI &amp; evaluation</button>
-      <button type="button" data-f="sw" aria-pressed="false" style="--c:var(--f-sw)"><i></i>Software</button>
-      <button type="button" data-f="ind" aria-pressed="false" style="--c:var(--f-ind)"><i></i>Industrial</button>
-      <button type="button" data-f="del" aria-pressed="false" style="--c:var(--f-del)"><i></i>Delivery</button>
-    </div>
-    <div class="pt-wrap">
-      <ul class="pt" id="pt"></ul>
-      <aside class="pt-panel idle" id="ptPanel" aria-live="polite">
-        <div class="pt-head"><div class="pt-big" id="ptBig"><span class="z">&mdash;</span><span class="sy">?</span></div><i class="ic" id="ptIc" style="--ic:url(img/icons/sparkles.svg)" aria-hidden="true"></i></div>
-        <span class="pt-fam" id="ptFam">Pick an element</span>
-        <h3 id="ptName">Where it's proved</h3>
-        <p id="ptText">Each tile points to the work on this page that shows it.</p>
-        <a class="btn" id="ptLink" href="#work" hidden>See it &rarr;</a>
-      </aside>
-    </div>
-  </div>
-</section>
-
 <section id="work" class="alt">
   <div class="wrap">
-    <div class="sh"><p class="eb"><b>04</b><i></i>Work</p><h2><span>Things I've <em class="s">built.</em></span></h2><p class="note">Three pieces of work. Open one; the evidence sits in the drawer underneath.</p></div>
+    <div class="sh"><p class="eb"><b>03</b><i></i>Work</p><h2><span>Things I've <em class="s">built.</em></span></h2><p class="note">Production software, agent workflows and customer integrations. Open a project for the details.</p></div>
 
     <div class="acc" id="acc">
      <div class="acc-item open">
@@ -758,8 +748,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <p><b>An agent QA office around it.</b> Scheduled agent departments write blind test questions from the manuals, grade the
                assistant's answers, triage failures and propose fixes on separate branches. The builder never sees the held-out questions,
                a merge gate decides what ships, and a human approves every merge. On its first morning the gate rejected one of the
-               office's own fixes. <a href="#reel">Watch it run</a> or read the
-               <a href="https://github.com/hamzahrizvi/groundedops/tree/experimental/agent-org-phase1" target="_blank" rel="noopener">code</a>.</p>
+               office's own fixes. <a href="#agentic-work">Watch it run</a> or read the
+               <a href="https://hamzahrizvi.github.io/groundedops-docs/" target="_blank" rel="noopener">docs and videos</a> (code on request).</p>
             <div class="figpair">
               <figure>
                 <span class="shot"><img src="img/answer-sources.png" alt="The assistant answering a hardware fault question, with a SOURCES panel citing the NV9 Spectral Range User Manual v1, pages 19, 60, 61 and 62." loading="lazy"></span>
@@ -784,7 +774,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
               <div class="row"><span>Agent departments: 4 running, 4 scheduled (from the office's task files)</span><span class="v good">8</span></div>
               <div class="row"><span>Reference corpus</span><span class="v">~200 pp</span></div>
             </div>
-            <a class="src-link" href="https://github.com/hamzahrizvi/groundedops" target="_blank" rel="noopener">github.com/hamzahrizvi/groundedops &#8599;</a>
+            <a class="src-link" href="https://hamzahrizvi.github.io/groundedops-docs/" target="_blank" rel="noopener">GroundedOps docs and videos &#8599;</a>
           </div>
         </details>
       </div>
@@ -798,6 +788,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="q"><span>retrieve &rarr; rerank &rarr; entailment check</span><span>answer or decline</span></div>
       </div>
     </article>
+<figure class="project-video"><video id="reelVid" src="img/reel.mp4?v=4" poster="img/reel.jpg?v=4" controls playsinline preload="metadata" aria-label="GroundedOps demo: cited answers and a handover when the manual cannot answer. Scenes rebuilt from the live interface; the unsupported question is staged."></video><figcaption>GroundedOps demo: cited answers and a handover when the manual cannot answer. Scenes rebuilt from the live interface; the unsupported question is staged.</figcaption></figure><div class="agent-work" id="agentic-work"><p class="k">GroundedOps · Agentic work</p><h3>Agents test and propose fixes. A person approves what ships.</h3><p>I built a workflow around the assistant with separate roles for testing, triage and development. The builder does not see the held-out questions, and a merge gate checks proposed changes. The first run rejected one of its own fixes.</p><figure class="project-video"><video id="agentVid" src="img/agents.mp4?v=3" poster="img/agents.jpg?v=3" controls playsinline preload="metadata" aria-label="Agent office recording, 8 October 2026, replayed at 3x: testing, triage and review before a change can merge."></video><figcaption>Agent office recording, 8 October 2026, replayed at 3x: testing, triage and review before a change can merge.</figcaption></figure></div>
       </div>
      </div>
 
@@ -903,41 +894,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="reel">
+<section id="skills">
   <div class="wrap">
-    <div class="sh"><p class="eb"><b>05</b><i></i>Films</p><h2><span>Two short <em class="s">films.</em></span></h2><p class="note">They open up as you scroll. Watch either with sound, full screen.</p></div>
-  </div>
-  <div class="film">
-    <div class="film-pin">
-      <p class="film-lbl"><b>1</b> The assistant, 23 seconds</p>
-      <figure class="reel-frame film-frame">
-        <video id="reelVid" src="img/reel.mp4?v=4" poster="img/reel.jpg?v=4" muted playsinline loop preload="metadata" width="1280" height="720"
-          aria-label="23-second reel: the GroundedOps assistant answering with a cited manual page, declining a question it cannot ground, then the four headline figures from this page with their source tags."></video>
-        <button class="film-play" type="button" data-src="img/reel.mp4?v=4" data-label="The assistant, 23 seconds">&#9654; Watch with sound</button>
-      </figure>
+    <div class="sh"><p class="eb"><b>04</b><i></i>Elements</p><h2><span>The periodic table of <em class="s">my stack.</em></span></h2><p class="note">24 elements in four families. Hover a tile to see where it's proved, or pick a family to light it up.</p></div>
+    <div class="chips-f" id="fam" role="group" aria-label="Filter by family">
+      <button type="button" data-f="" aria-pressed="true">All</button>
+      <button type="button" data-f="ai" aria-pressed="false" style="--c:var(--f-ai)"><i></i>AI &amp; evaluation</button>
+      <button type="button" data-f="sw" aria-pressed="false" style="--c:var(--f-sw)"><i></i>Software</button>
+      <button type="button" data-f="ind" aria-pressed="false" style="--c:var(--f-ind)"><i></i>Industrial</button>
+      <button type="button" data-f="del" aria-pressed="false" style="--c:var(--f-del)"><i></i>Delivery</button>
+    </div>
+    <div class="pt-wrap">
+      <ul class="pt" id="pt"></ul>
+      <aside class="pt-panel idle" id="ptPanel" aria-live="polite">
+        <div class="pt-head"><div class="pt-big" id="ptBig"><span class="z">&mdash;</span><span class="sy">?</span></div><i class="ic" id="ptIc" style="--ic:url(img/icons/sparkles.svg)" aria-hidden="true"></i></div>
+        <span class="pt-fam" id="ptFam">Pick an element</span>
+        <h3 id="ptName">Where it's proved</h3>
+        <p id="ptText">Each tile points to the work on this page that shows it.</p>
+        <a class="btn" id="ptLink" href="#work" hidden>See it &rarr;</a>
+      </aside>
     </div>
   </div>
-  <div class="wrap">
-    <figcaption class="reel-cap"><b>How this was made.</b> The widget scenes are rebuilt in HTML from the live assistant's screens; the second
-      question is a staged example the manuals can't answer. Every figure is the one on this page, with its tag.</figcaption>
-  </div>
-  <div class="film">
-    <div class="film-pin">
-      <p class="film-lbl"><b>2</b> The agent office, live, 23 seconds</p>
-      <figure class="reel-frame film-frame">
-        <video id="agentVid" src="img/agents.mp4?v=3" poster="img/agents.jpg?v=3" muted playsinline loop preload="metadata" width="1920" height="1080"
-          aria-label="23-second film: the live GroundedOps office view. Agents write blind test questions, the test lab runs them, the product owner triages and reports, the owner approves, Dev builds, and a fix that fails the hidden-question check is held back."></video>
-        <button class="film-play" type="button" data-src="img/agents.mp4?v=3" data-label="The agent office, live, 23 seconds">&#9654; Watch with sound</button>
-      </figure>
-    </div>
-  </div>
-  <div class="wrap">
-    <figcaption class="reel-cap"><b>How this was made.</b> A recording of the real HQ page: the pixel office, the status of each agent, the hand-offs and the activity feed are the office's own records from the morning of 8 October 2026, replayed at 3x. The code is public on the <a href="https://github.com/hamzahrizvi/groundedops/tree/experimental/agent-org-phase1" target="_blank" rel="noopener">experimental/agent-org-phase1</a> branch.</figcaption>
-  </div>
-  <dialog class="film-dlg" id="filmDlg" aria-label="Film player">
-    <button class="film-x" type="button" aria-label="Close the film">&times;</button>
-    <video id="dlgVid" controls playsinline></video>
-  </dialog>
 </section>
 
 <section id="learning" class="alt">
@@ -1001,7 +978,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p>Applied AI, forward-deployed and solutions engineering roles &mdash; where someone has to own it end to end and be right.</p>
     <div class="clinks">
       <a class="clink" href="mailto:hamzahrizvi2@gmail.com"><span class="ck">Email</span> hamzahrizvi2@gmail.com</a>
-      <a class="clink" href="https://linkedin.com/in/hamzah-rizvi" target="_blank" rel="noopener"><span class="ck">LinkedIn</span> /in/hamzah-rizvi</a>
+      <a class="clink" href="https://linkedin.com/in/hamzah-rizvi-90b629168" target="_blank" rel="noopener"><span class="ck">LinkedIn</span> /in/hamzah-rizvi</a>
       <a class="clink" href="https://github.com/hamzahrizvi" target="_blank" rel="noopener"><span class="ck">GitHub</span> @hamzahrizvi</a>
       <a class="clink" href="tel:+447478631940"><span class="ck">Phone</span> 07478 631940</a>
     </div>
@@ -1012,7 +989,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <footer>
   <div class="wrap">
-    <span>Syed Muhammad Hamzah Rizvi &middot; Applied AI, deployment &amp; integration</span>
+    <span>Syed Muhammad Hamzah Rizvi &middot; AI products, Azure &amp; customer delivery</span>
     <span>Every figure sourced &middot; last updated October 2026</span>
   </div>
 </footer>
@@ -1227,25 +1204,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   // a film held at full size resumes when the visitor comes back to the tab
   document.addEventListener('visibilitychange',function(){ if(!document.hidden) frame(); });
 
-  // numbers scroll sideways while the section is pinned
-  (function(){
-    var hs=document.getElementById('hs'), pin=document.getElementById('hsPin'), rail=document.getElementById('hsRail'),
-        meter=document.getElementById('hsMeter'), dist=0;
-    if(!hs||!pin||!rail) return;
-    function measure(){
-      dist=Math.max(0,rail.scrollWidth-pin.clientWidth+28);
-      hs.style.setProperty('--hs-h',(innerHeight+dist)+'px'); move();
-    }
-    function move(){
-      var p=dist>0?Math.min(1,Math.max(0,-hs.getBoundingClientRect().top/dist)):0;
-      rail.style.transform='translate3d('+(-p*dist)+'px,0,0)'; meter.style.transform='scaleX('+p+')';
-    }
-    var t=false;
-    addEventListener('scroll',function(){ if(!t){t=true;requestAnimationFrame(function(){move();t=false;});} },{passive:true});
-    addEventListener('resize',measure); addEventListener('load',measure);
-    if(document.fonts&&document.fonts.ready) document.fonts.ready.then(measure);
-    measure();
-  })();
 
 })();
 </script>
