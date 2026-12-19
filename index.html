@@ -100,8 +100,6 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .brand{pointer-events:auto;display:flex;align-items:center;gap:10px;text-decoration:none;padding:5px 14px 5px 5px;border-radius:999px;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);transition:padding .4s var(--ease)}
 .brand i{width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--on-accent);display:inline-flex;align-items:center;justify-content:center;font-family:var(--display);font-style:normal;font-weight:800;font-size:12.5px;letter-spacing:.02em;flex:none}
 .brand span{font-family:var(--display);font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;max-width:260px;transition:max-width .5s var(--ease),opacity .3s}
-.scrolled .brand{padding-right:5px}
-.scrolled .brand span{max-width:0;opacity:0}
 .pill{pointer-events:auto;min-width:0;display:flex;gap:2px;padding:5px;border-radius:999px;background:color-mix(in srgb,var(--surface) 82%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:var(--shadow);overflow-x:auto;scrollbar-width:none;max-width:100%}
 .pill::-webkit-scrollbar{display:none}
 .pill a{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-decoration:none;color:var(--ink-2);padding:8px 13px;border-radius:999px;white-space:nowrap;transition:background .3s var(--ease),color .3s}
@@ -572,7 +570,7 @@ section{padding-top:64px!important;padding-bottom:64px!important}
 .js #numbers .rail{max-width:var(--wrap);margin:0 auto;padding:0 28px;transform:none!important;width:100%}
 .js #numbers .nums{display:grid;width:auto;grid-template-columns:repeat(4,minmax(0,1fr))}
 .js #numbers .num{min-height:320px;padding:22px;min-width:0}
-.js #numbers .hs-hint{display:none}.brand{gap:12px}.brand img{width:74px;height:58px;object-fit:contain;background:#fff;border-radius:10px;padding:8px}.brand span{font-family:var(--display);font-size:14px;max-width:110px}
+.js #numbers .hs-hint{display:none}.viz.brand{gap:12px}.viz.brand img{width:74px;height:58px;object-fit:contain;background:#fff;border-radius:10px;padding:8px}.viz.brand span{font-family:var(--display);font-size:14px;white-space:normal;line-height:1.2}
 .num .ct{top:10px;right:14px}.num .lbl{font-size:.93rem}.num .src{font-size:10.5px}
 .project-video{margin:24px 0 0}.project-video video{display:block;width:100%;max-height:460px;aspect-ratio:16/9;background:#000;border:1px solid var(--line);border-radius:16px}
 .project-video figcaption{font-size:.85rem;color:var(--muted);margin-top:10px;line-height:1.5}
@@ -603,7 +601,7 @@ section{padding-top:64px!important;padding-bottom:64px!important}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#"><i aria-hidden="true">HR</i><span>Syed Muhammad Hamzah Rizvi</span></a>
+    <a class="brand" href="#"><i aria-hidden="true">HR</i><span>Hamzah Rizvi</span></a>
     <nav class="pill" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#numbers">Numbers</a>
