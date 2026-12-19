@@ -579,6 +579,31 @@ section{padding-top:64px!important;padding-bottom:64px!important}
 .agent-work{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}.agent-work h3{font-family:var(--display);font-size:1.65rem;margin:12px 0}.agent-work>p{max-width:76ch}
 @media(max-width:1100px){.js #numbers .nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.js #numbers .nums{grid-template-columns:1fr}.js #numbers .num{min-height:270px}section{padding-top:40px!important;padding-bottom:40px!important}}
+
+/* open project fits one screen */
+.acc-panel{padding:28px 30px 24px}
+.w{gap:30px}
+.w h3{font-size:clamp(1.6rem,2.3vw,2.1rem);margin:0 0 12px}
+.w-txt>p{font-size:1rem;margin:0 0 16px}
+.chips li{padding:6px 10px;font-size:11px}.chips b{font-size:13px}
+.w-vis{height:320px}
+/* more I've built */
+.more-h{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,2.2vw,1.8rem);letter-spacing:-.02em;margin:56px 0 18px}
+.side{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.sp{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.sp>img,.sp .ph{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;border-bottom:1px solid var(--line);background:var(--sunk)}
+.sp .ph{display:flex;align-items:center;justify-content:center}.sp .ph .ic{width:56px;height:56px;color:var(--accent)}
+.sp>div{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.sp .k{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0}
+.sp h4{font-family:var(--display);font-weight:800;font-size:1.3rem;letter-spacing:-.015em;margin:0}
+.sp p{margin:0;color:var(--ink-2);font-size:.95rem}
+.sp .st{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:auto;padding-top:6px}
+.sp a,.sp .na{font-family:var(--mono);font-size:12px;align-self:flex-start;text-decoration:none;border:1px solid var(--line-2);padding:7px 13px;border-radius:999px}
+.sp .na{color:var(--muted);border-style:dashed}
+.sp a:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:980px){.side{grid-template-columns:1fr}}
+.w-vis.vid{height:auto;aspect-ratio:16/9;align-self:center;background:#000}.w-vis.vid video{display:block;width:100%;height:100%;object-fit:contain}
+.more-body .agent-work{margin:18px 0}
 </style>
 
 <div class="progress" aria-hidden="true"></div>
@@ -733,37 +758,23 @@ section{padding-top:64px!important;padding-bottom:64px!important}
             <p><b>A bug worth keeping.</b> My own tests caught the checker reading the wrong output of its model. It was passing invented claims and refusing correct ones while every dashboard looked fine. That's why every bug since has become a named test.</p>
             <div class="figpair">
               <figure>
-                <span class="shot"><img src="img/answer-sources.png" alt="The assistant answering a hardware fault question, with a SOURCES panel citing the NV9 Spectral Range User Manual v1, pages 19, 60, 61 and 62." loading="lazy"></span>
+                <span class="shot"><img src="img/answer-sources.png" alt="The assistant explaining how to turn on Sentry Mode, verified against the Model 3 Owner's Manual, pages 10, 154 and 155." loading="lazy"></span>
                 <figcaption><b>Grounded.</b> Every answer carries the document and page numbers it came from.</figcaption>
               </figure>
               <figure>
-                <span class="shot"><img src="img/answer-refusal.png" alt="The assistant declining to answer, saying the information is not in its knowledge base and offering to hand the user to the support team." loading="lazy"></span>
+                <span class="shot"><img src="img/answer-refusal.png" alt="Asked about paying for Supercharging with Apple Pay, the assistant says the manual does not cover it and offers to email support." loading="lazy"></span>
                 <figcaption><b>Handed over.</b> When the manuals can't support an answer, the user goes to the support team.</figcaption>
               </figure>
             </div>
-            <div class="demo">
-              <button class="demo-frame" id="demoBtn" type="button" aria-label="Play the embedded widget demo">
-                <img id="demoImg" src="img/widget-poster.png" alt="The GroundedOps support widget embedded on a product page, collapsed to its launcher button." loading="lazy">
-                <span class="play"><span>Play demo</span></span>
-              </button>
-              <figcaption><b>The embeddable widget, running.</b> Single-file, dependency-free JavaScript, CORS-scoped to allowed origins.</figcaption>
-            </div>
+            <div class="agent-work" id="agentic-work"><p class="k">GroundedOps · Agentic work</p><h3>AI agents test it every week. I approve what ships.</h3><p>Built with Claude Code. One agent writes blind questions from the manuals and grades the answers, others plan and build fixes on their own branches, and nothing merges until the tests pass and I sign off. On its first morning it rejected one of its own fixes.</p><figure class="project-video"><video id="agentVid" src="img/agents.mp4?v=3" poster="img/agents.jpg?v=3" controls playsinline preload="metadata" aria-label="Agent office recording, 8 October 2026, replayed at 3x: testing, triage and review before a change can merge."></video><figcaption>Agent office recording, 8 October 2026, replayed at 3x: testing, triage and review before a change can merge.</figcaption></figure></div>
             <a class="src-link" href="https://github.com/hamzahrizvi/groundedops-docs" target="_blank" rel="noopener">Code on GitHub &#8599;</a>
             <a class="src-link" href="https://hamzahrizvi.github.io/groundedops-docs/" target="_blank" rel="noopener">Overview and films &#8599;</a>
           </div>
         </details>
       </div>
-      <div class="w-vis gv" aria-hidden="true">
-        <div class="doc d3"></div>
-        <div class="doc d2"></div>
-        <div class="doc d1"><i></i><i></i><i></i><i class="hit"></i><i></i><i></i><i></i><i></i><span class="scan"></span></div>
-        <span class="pg">p. 19</span>
-        <div class="ans ok"><b>Grounded answer</b><em>cites manual, page 19</em></div>
-        <div class="ans no"><b>Not in the docs</b><em>handed to a person</em></div>
-        <div class="q"><span>search &rarr; answer &rarr; check</span><span>answer or hand over</span></div>
-      </div>
+      <div class="w-vis vid"><video id="reelVid" src="img/reel.mp4?v=5" poster="img/reel.jpg?v=5" controls playsinline preload="metadata" aria-label="GroundedOps on the public Tesla Model 3 manual: a cited answer, then a handover when the manual has nothing on the question."></video></div>
     </article>
-<figure class="project-video"><video id="reelVid" src="img/reel.mp4?v=4" poster="img/reel.jpg?v=4" controls playsinline preload="metadata" aria-label="GroundedOps demo: cited answers and a handover when the manual cannot answer. Scenes rebuilt from the live interface; the unsupported question is staged."></video><figcaption>GroundedOps demo: cited answers and a handover when the manual cannot answer. Scenes rebuilt from the live interface; the unsupported question is staged.</figcaption></figure><div class="agent-work" id="agentic-work"><p class="k">GroundedOps · Agentic work</p><h3>AI agents test it every week. I approve what ships.</h3><p>Built with Claude Code. One agent writes blind questions from the manuals and grades the answers, others plan and build fixes on their own branches, and nothing merges until the tests pass and I sign off. On its first morning it rejected one of its own fixes.</p><figure class="project-video"><video id="agentVid" src="img/agents.mp4?v=3" poster="img/agents.jpg?v=3" controls playsinline preload="metadata" aria-label="Agent office recording, 8 October 2026, replayed at 3x: testing, triage and review before a change can merge."></video><figcaption>Agent office recording, 8 October 2026, replayed at 3x: testing, triage and review before a change can merge.</figcaption></figure></div>
+
       </div>
      </div>
 
@@ -862,9 +873,33 @@ section{padding-top:64px!important;padding-bottom:64px!important}
      </div>
     </div>
 
+    <h3 class="more-h rv">More I've built</h3>
+    <div class="side rv">
+      <article class="sp">
+        <img src="img/proj-finance.jpg" alt="Rizvi Finance home screen: two linked banks, one asking to be reconnected, recent activity and spending by category." loading="lazy">
+        <div><p class="k">Fintech &middot; Plaid sandbox</p><h4>Rizvi Finance</h4>
+        <p>A small lender as a web and Android app. Link several banks, see balances and spending, apply for a loan and repay it by bank payment. Most of the work went into what happens when things go wrong: expired bank logins, refused repayments, short accounts.</p>
+        <p class="st">Python &middot; Plaid API &middot; Android &middot; Postman / Newman</p>
+        <a href="https://github.com/hamzahrizvi/rizvi-finance-plaid" target="_blank" rel="noopener">Code &#8599;</a></div>
+      </article>
+      <article class="sp">
+        <img src="img/proj-payments.jpg" alt="Payments Desk home screen: four payments waiting for approval, recent activity and spend by supplier." loading="lazy">
+        <div><p class="k">Fintech &middot; AI agents</p><h4>Agent Payments Desk</h4>
+        <p>AI agents can ask for a supplier payment but have no way to approve one. Coded rules decide what goes straight through, a person approves the rest, and every step lands in a tamper-evident log. Invented company, simulated payments.</p>
+        <p class="st">Python &middot; FastAPI &middot; Next.js &middot; TypeScript &middot; MCP</p>
+        <span class="na">Code walkthrough on request</span></div>
+      </article>
+      <article class="sp">
+        <div class="ph" aria-hidden="true"><i class="ic" style="--ic:url(img/icons/scan-face.svg)"></i></div>
+        <div><p class="k">Android &middot; biometrics</p><h4>Visitor check-in kiosk</h4>
+        <p>A tablet app that checks visitors in, messages the host on Teams, enrols their face on the building's door system and removes it again at check-out, without ever touching a colleague's existing access.</p>
+        <p class="st">Android &middot; Capacitor &middot; REST APIs &middot; Power Automate</p>
+        <a href="https://github.com/hamzahrizvi/Android-Kiosk-App-with-Face-Recognition" target="_blank" rel="noopener">Code &#8599;</a></div>
+      </article>
+    </div>
     <div class="also rv"><span>Also on GitHub</span>
       <a href="https://github.com/hamzahrizvi/manufacturing-dashboard" target="_blank" rel="noopener">manufacturing-dashboard &#8599;</a>
-      <a href="https://github.com/hamzahrizvi/Android-Kiosk-App-with-Face-Recognition" target="_blank" rel="noopener">android-kiosk-face-recognition &#8599;</a>
+      <a href="https://github.com/hamzahrizvi/rag-document-chatbot" target="_blank" rel="noopener">rag-document-chatbot &#8599;</a>
     </div>
   </div>
 </section>
@@ -908,12 +943,24 @@ section{padding-top:64px!important;padding-bottom:64px!important}
 
 <section id="cv">
   <div class="wrap">
-    <div class="sh"><p class="eb"><b>06</b><i></i>CV</p><h2><span>Take a <em class="s">CV.</em></span></h2></div>
+    <div class="sh"><p class="eb"><b>06</b><i></i>CV</p><h2><span>Take a <em class="s">CV.</em></span></h2><p class="note">Tick what you are hiring for, or just grab the general one.</p></div>
     <div class="cvbox rv">
       <div class="cv-quick">
-        <p>One page: experience, GroundedOps and the MSc research.</p>
-        <a class="btn primary" href="cv/Hamzah-Rizvi-CV.pdf" download>Download CV (PDF) &darr;</a>
+        <p><b>In a hurry?</b> The general CV covers applied AI, deployment and integration.</p>
+        <a class="btn primary" id="cvGeneral" href="cv/Hamzah-Rizvi-CV-Forward-Deployed-Engineer.pdf" download>Download the general CV (PDF) &darr;</a>
       </div>
+      <fieldset class="cv-pick" id="cvPick">
+        <legend>Or tick the skills you need and I'll point you to the closest CV</legend>
+        <div class="cv-skills" id="cvSkills"></div>
+      </fieldset>
+      <div class="cv-result" id="cvResult" aria-live="polite">
+        <p class="cv-hint">Tick one or more skills above. The best-fitting CV appears here with a download button.</p>
+      </div>
+      <details class="cv-all">
+        <summary>All 12 CVs</summary>
+        <ul id="cvAll"></ul>
+      </details>
+      <p class="cv-note">Each CV is two pages and tells the same story with a different emphasis. The match is a simple tally of what each CV leads with.</p>
     </div>
   </div>
 </section>
@@ -1143,6 +1190,69 @@ section{padding-top:64px!important;padding-bottom:64px!important}
   document.addEventListener('visibilitychange',function(){ if(!document.hidden) frame(); });
 
 
+})();
+</script>
+<script>
+(function(){
+  var GENERAL='fde';
+  var CVS={
+    fde:{n:'Forward Deployed Engineer',l:'Engineering, applied AI and end-to-end customer deployment.',f:'Forward-Deployed-Engineer'},
+    integration:{n:'Integration Engineer',l:'APIs, connected devices, partner integration and onboarding.',f:'Integration-Engineer'},
+    se:{n:'Solutions Engineer',l:'Technical demos, discovery and integration, with applied AI.',f:'Solutions-Engineer'},
+    sc:{n:'Solutions Consultant',l:'Technical implementation and integration for enterprise customers.',f:'Solutions-Consultant'},
+    sa:{n:'AI Solutions Architect',l:'Discovery, solution design, prototypes and technical workshops.',f:'AI-Solutions-Architect'},
+    ds:{n:'AI Deployment Strategist',l:'Scoping, success metrics and taking AI from pilot to production.',f:'AI-Deployment-Strategist'},
+    aie:{n:'AI Engineer',l:'RAG, agents, deep learning and containerised deployment.',f:'AI-Engineer'},
+    ait:{n:'AI Reliability & Test Automation Engineer',l:'Regression suites, evaluation and grounding checks for AI systems.',f:'AI-Test-Automation-Engineer'},
+    tse:{n:'Technical Support Engineer',l:'Escalation ownership, root-cause diagnosis and API guidance.',f:'Technical-Support-Engineer'},
+    ops:{n:'Customer Operations & Technical Support',l:'Deep troubleshooting, tooling, documentation and training.',f:'Customer-Operations'},
+    en:{n:'AI Enablement Specialist',l:'Training, tool evaluation and practical AI adoption.',f:'AI-Enablement-Specialist'},
+    ctl:{n:'Controls & Process Engineer',l:'Automation, PLC and process improvement with digital enablement.',f:'Controls-and-Process-Engineer'}
+  };
+  // what each CV leads with, 3 = leads, 2 = strong, 1 = mentioned
+  var SKILLS=[
+    {id:'ai',t:'AI agents, LLMs and RAG',w:{aie:3,ds:3,sa:3,fde:3,ait:2,se:2,en:2,tse:1,ops:1,integration:1}},
+    {id:'eval',t:'Model evaluation and testing',w:{ait:3,aie:2,fde:1,ds:1,sa:1}},
+    {id:'api',t:'REST APIs, webhooks and authentication',w:{integration:3,sc:3,aie:2,fde:2,se:2,sa:2,tse:2,ait:2,ctl:1}},
+    {id:'int',t:'System and partner integration',w:{integration:3,sc:3,ds:2,sa:2,fde:2,se:2}},
+    {id:'dev',t:'Connected devices and biometrics',w:{integration:3,fde:2,sc:1,tse:1,aie:1}},
+    {id:'onb',t:'Customer onboarding and implementation',w:{sc:3,integration:3,fde:2,ds:2,sa:1,se:1}},
+    {id:'pre',t:'Pre-sales, demos and discovery',w:{se:3,sa:3,ds:2,fde:1,sc:1}},
+    {id:'fde',t:'Forward-deployed, end-to-end delivery',w:{fde:3,ds:2,sa:1}},
+    {id:'strat',t:'Pilot scoping and delivery strategy',w:{ds:3,sa:1,sc:1}},
+    {id:'sup',t:'Technical support and escalations',w:{tse:3,ops:3,integration:1,en:1}},
+    {id:'doc',t:'Documentation, training and enablement',w:{en:3,ops:3,integration:2,tse:1,se:1,aie:1}},
+    {id:'py',t:'Python and backend engineering',w:{aie:3,ait:3,fde:2,sa:1,tse:1}},
+    {id:'plc',t:'PLC, automation and control systems',w:{ctl:3}},
+    {id:'proc',t:'Manufacturing and process improvement',w:{ctl:3}}
+  ];
+  var ORDER=['fde','integration','se','sc','sa','ds','aie','ait','tse','ops','en','ctl'];
+  function href(id){return 'cv/Hamzah-Rizvi-CV-'+CVS[id].f+'.pdf';}
+  var gen=document.getElementById('cvGeneral'); if(gen) gen.href=href(GENERAL);
+  var box=document.getElementById('cvSkills'), res=document.getElementById('cvResult'), all=document.getElementById('cvAll');
+  if(!box||!res) return;
+  box.innerHTML=SKILLS.map(function(k){return '<label><input type="checkbox" value="'+k.id+'"><span>'+k.t+'</span></label>';}).join('');
+  all.innerHTML=ORDER.map(function(id){return '<li><a href="'+href(id)+'" download>'+CVS[id].n+'</a></li>';}).join('');
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function update(){
+    var on=[].slice.call(box.querySelectorAll('input:checked')).map(function(i){return i.value;});
+    if(!on.length){res.className='cv-result';res.innerHTML='<p class="cv-hint">Tick one or more skills above. The best-fitting CV appears here with a download button.</p>';return;}
+    var picked=SKILLS.filter(function(k){return on.indexOf(k.id)>-1;});
+    var rows=ORDER.map(function(id,pos){
+      var score=0,strong=0;
+      picked.forEach(function(k){var w=k.w[id]||0;score+=w;if(w>=2)strong++;});
+      return {id:id,score:score,strong:strong,pos:pos};
+    }).sort(function(a,b){return b.score-a.score||b.strong-a.strong||a.pos-b.pos;});
+    var top=rows[0], cv=CVS[top.id];
+    var lead=picked.filter(function(k){return (k.w[top.id]||0)>=2;}).map(function(k){return esc(k.t);});
+    var alt=rows.slice(1,3).filter(function(r){return r.score>0;}).map(function(r){return '<a href="'+href(r.id)+'" download>'+esc(CVS[r.id].n)+'</a>';});
+    res.className='cv-result has';
+    res.innerHTML='<div class="cv-top"><div><h3>'+esc(cv.n)+'</h3><p class="cv-line">'+esc(cv.l)+'</p></div>'+
+      '<a class="btn primary" href="'+href(top.id)+'" download>Download this CV (PDF) &darr;</a></div>'+
+      '<p class="cv-cover"><b>'+top.strong+' of '+picked.length+'</b> ticked skills are a main focus of this CV'+(lead.length?': '+lead.join(', '):'')+'.</p>'+
+      (alt.length?'<p class="cv-alt">Also close: '+alt.join(' &middot; ')+'.</p>':'');
+  }
+  box.addEventListener('change',update);
 })();
 </script>
 </body>
