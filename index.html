@@ -1034,23 +1034,9 @@ section{padding-top:64px!important;padding-bottom:64px!important}
     });
   })();
 
-  // magnetic snap: when scrolling stops near a section or a card, settle it just below the top bar
-  (function(){ var bar=document.querySelector('.top'), stack=document.getElementById('pstack'), me=document.getElementById('me'), busy=false;
-    function absTop(el){ return el.getBoundingClientRect().top+scrollY; }
-    function targets(){ var clear=82, t=[0];
-      document.querySelectorAll('section').forEach(function(sec){ t.push(absTop(sec)+parseFloat(getComputedStyle(sec).paddingTop)-clear); });
-      if(stack){ var y=absTop(stack); [].forEach.call(stack.querySelectorAll('.pcard'),function(c,i){
-        var stuck=parseFloat(c.style.top)||96+i*16; t.push(y-(96+i*16)); if(stuck<96+i*16) t.push(y-stuck); y+=c.offsetHeight+28; }); }
-      return t; }
-    function snap(){ if(busy){ busy=false; return; }
-      var y=scrollY, meEnd=me?me.offsetHeight-innerHeight:0; if(me&&y>4&&y<meEnd-40) return;
-      var best=null; targets().forEach(function(t){ if(best===null||Math.abs(t-y)<Math.abs(best-y)) best=t; });
-      var d=best-y, range=Math.min(150,innerHeight*.2);
-      if(best!==null&&Math.abs(d)>2&&Math.abs(d)<range){ busy=true; scrollTo({top:best,behavior:'smooth'}); } }
-    // the top bar slides away while reading down, and comes back on the first scroll up
-    var lastY=scrollY; addEventListener('scroll',function(){ var y=scrollY; if(bar){ if(y>lastY+3&&y>240) bar.classList.add('hide'); else if(y<lastY-3||y<240) bar.classList.remove('hide'); } lastY=y; },{passive:true});
-    if('onscrollend' in window) addEventListener('scrollend',snap);
-    else { var tm; addEventListener('scroll',function(){ clearTimeout(tm); tm=setTimeout(snap,160); },{passive:true}); }
+  // the top bar slides away while reading down, and comes back on the first scroll up
+  (function(){ var bar=document.querySelector('.top'), lastY=scrollY;
+    addEventListener('scroll',function(){ var y=scrollY; if(bar){ if(y>lastY+3&&y>240) bar.classList.add('hide'); else if(y<lastY-3||y<240) bar.classList.remove('hide'); } lastY=y; },{passive:true});
   })();
 </script>
 <script data-goatcounter="https://hamzahrizvi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
